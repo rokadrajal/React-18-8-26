@@ -6,7 +6,7 @@ function Header() {
     const navigate = useNavigate();
 
     useEffect(() => {
-        console.log("hear");
+        console.log("here");
     }, [islogin]);
 
     return (

@@ -17,6 +17,7 @@ function Login() {
             if(password == localdata.password)
             {
                 islogin = true;
+                localStorage.setItem("login", JSON.stringify({islogin : true}));
                 nevigate("/home");
             }
         }
@@ -26,10 +27,13 @@ function Login() {
         
     }
 
-    useEffect(()=>{
-        if(islogin == true)
-        localStorage.setItem("login", JSON.stringify({islogin : true}));
-    },[islogin]);
+    // useEffect(()=>{
+    //     if(islogin == true)
+    //     {
+    //         localStorage.setItem("login", JSON.stringify({islogin : true}));
+    //         console.log(islogin);
+    //     }
+    // },[islogin]);
 
 
     return (
